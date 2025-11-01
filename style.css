@@ -1,0 +1,131 @@
+*{
+    padding: 0;
+    margin: 0;
+    
+}
+html,body{
+    height: 100%;
+}
+
+body{
+    background-image: url(./image4.jpg);
+    background-size: cover;
+    background-position: center;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+   
+ .menu-bar{
+    background: rgb(146, 173, 146);
+    text-align: center;
+} 
+.menu-bar ul{
+    display: inline-flex;
+    list-style: none;
+    color: #fff;
+}
+.menu-bar ul li{
+    width: 120px;
+    padding: 15px;
+    margin: 15px;
+    
+}
+.menu-bar ul li a{
+    text-decoration: none;
+    color: white;
+}
+ .active, .menu-bar ul li:hover{
+  background:rgb(78, 140, 78) ;
+  border-radius: 3px;
+}
+.menu-bar .fa{
+    margin-right: 8px;
+}
+.sub-menu-1{
+    display: none;
+}
+.menu-bar ul li:hover .sub-menu-1
+{
+    display: block;
+    position: absolute;
+    background: rgb(146, 173, 146);
+    margin-left: 15px;
+    margin-top: 15px;
+}
+.menu-bar ul li:hover .sub-menu-1 ul 
+{
+    display: block;
+    margin: 10px;
+}
+.menu-bar ul li:hover .sub-menu-1 ul li
+{
+    width: 150px;
+    padding: 10px;
+    border-bottom: 1px dotted white;
+    background: transparent;
+    border-radius: 0;
+    text-align: center;
+}
+.menu-bar ul li:hover .sub-menu-1 ul li:last-child
+{
+    border-bottom: none;
+}
+.menu-bar ul li:hover .sub-menu-1 ul li a:hover
+{
+    color: #b2ff00;
+}
+.fa-angle-right
+{
+    float: right;
+}
+.sub-menu-2
+{
+    display: none;
+}
+.hover-me:hover .sub-menu-2
+{
+    position: absolute;
+    display: block;
+    margin-top: -40px;
+    margin-left: 140px;
+   background: rgb(146, 173, 146);
+   }
+  nav .fa-solid{
+    display: none;
+  }
+/* -------------------css for small screen-------------------- */
+@media only screen and (max-width:600px){
+ body{
+    background-image: url(./image2.jpg);
+    
+ }
+ nav .fa-solid{
+    display: block;
+    font-size: 25px;
+  }
+  nav ul{
+    position: fixed;
+    background:  rgb(146, 173, 146);
+    top: 0;
+    right: -200px;
+    width: 200px;
+    height:100vh;
+    padding-top: 50px;
+    flex-direction: column;
+    z-index: 2;
+    transition:right 0.5s ;
+
+  }
+  nav ul li{
+    display: block;
+    margin-top: 25px;
+  }
+  nav ul .fa-solid{
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    cursor: pointer;
+  }
+
+   
+}
